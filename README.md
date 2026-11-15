@@ -1,5 +1,7 @@
 # g-mang-hud-mattfor-edition
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 A very, VERY old HUD that I still use and have updated over the years for my own deranged spy main needs.
 
 ## Features
@@ -16,6 +18,6 @@ And that's it!
 
 ## License
 
-Based on G-Mang HUD.
+MIT, see [LICENSE](LICENSE). By [MattFor](https://github.com/MattFor).
 
-<!-- TODO(user): choose a licence. MIT was not added: this is derived from G-Mang HUD and the fonts in resource/ are third-party. Then add LICENSE and a licence badge. -->
+Based on G-Mang HUD. The fonts in `resource/` belong to their respective owners.

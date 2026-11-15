@@ -1,2 +1,7 @@
 # Auto detect text files and perform LF normalization
-* text=auto
+* text=auto eol=lf
+*.dat binary
+*.ico binary
+*.ttf binary
+*.cache binary
+resource/closecaption_*.txt binary

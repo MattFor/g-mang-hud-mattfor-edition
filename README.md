@@ -1,4 +1,4 @@
-# g-mang-hud-mattfor-edition
+# G-Mang HUD MattFor Edition
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 

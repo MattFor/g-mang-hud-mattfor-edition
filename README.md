@@ -34,4 +34,4 @@ Every file in `customizations/` is a variant of one HUD element. Its first line 
 
 MIT, see [LICENSE](LICENSE). By [MattFor](https://github.com/MattFor).
 
-Based on G-Mang HUD. The fonts in `resource/` belong to their respective owners.
+Based on [G-Mang HUD](https://github.com/TF2HUDsArchive/G-Mang-Hud). The fonts in `resource/` belong to their respective owners.
